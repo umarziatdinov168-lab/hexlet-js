@@ -1,0 +1,12 @@
+{
+  "name": "hexlet-hello-world",
+  "version": "1.0.0",
+  "description": "My first project in this repository",
+  "license": "ISC",
+  "author": "X",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
